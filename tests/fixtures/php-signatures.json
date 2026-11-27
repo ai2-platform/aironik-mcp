@@ -1,0 +1,15 @@
+{
+  "source": "AironikIntegratorGuard -> AironikProtocolGuard::signatureKey",
+  "key": "airi_0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "timestamp": "1795780800",
+  "cases": [
+    {
+      "raw_body": "{\"email\":\"client@example.com\",\"bot_name\":\"Бот / 🤖\",\"external_bot_id\":\"client-001\",\"description\":\"строка\\nдва\"}",
+      "signature": "sha256=55d567fe2f9176e7c76b871a17faf513646b17b70e670deb0de39474430c6ed7"
+    },
+    {
+      "raw_body": "",
+      "signature": "sha256=d29edc39483c1bd300a422ae9378329e7257420c3b9bc35190063f74a41f0855"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "aironik-mcp",
+  "version": "0.1.0",
+  "description": "AIRONIK MCP server for integrator companies: request consent and manage bot connection requests.",
+  "license": "MIT",
+  "author": "AI2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ai2-platform/aironik-mcp.git"
+  },
+  "homepage": "https://github.com/ai2-platform/aironik-mcp#readme",
+  "bugs": "https://github.com/ai2-platform/aironik-mcp/issues",
+  "type": "module",
+  "bin": {
+    "aironik-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "start": "node dist/index.js",
+    "prepack": "npm run build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "aironik",
+    "mcp",
+    "integrator",
+    "bots"
+  ],
+  "dependencies": {
+    "@hono/node-server": "^1.19.9",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "typescript": "^5.7.0"
+  }
+}
